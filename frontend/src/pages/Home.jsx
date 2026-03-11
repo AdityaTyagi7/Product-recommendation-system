@@ -4,6 +4,7 @@ import { Brain, Search, Sparkles, BarChart3, ShoppingCart, LayoutDashboard, Cpu,
 import { HeroHighlight, Highlight } from '../components/ui/hero-highlight';
 import { ThreeDMarquee } from '../components/ui/3d-marquee';
 import { TextGenerateEffect } from '../components/ui/text-generate-effect';
+import Testimonials from '../components/Testimonials';
 
 const PRODUCT_IMAGES = [
     '/assets/headphones.png',
@@ -224,6 +225,9 @@ export default function Home() {
                     ))}
                 </div>
             </section>
+
+            {/* Testimonials */}
+            <Testimonials />
 
             {/* CTA */}
             <section className="max-w-3xl mx-auto px-4 sm:px-6 py-20 text-center">
